@@ -8,6 +8,6 @@
 
 
 ### Очередь заявок
-
+<img width="568" height="300" alt="image" src="https://github.com/user-attachments/assets/b1abe62e-0175-4c3a-b930-bb177370c6a1" />
 
 ### Резервная копия данных
