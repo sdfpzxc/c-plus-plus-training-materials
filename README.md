@@ -36,6 +36,7 @@
 | **Урок 03** | Повторение и изучение работы памяти | [lesson_03](https://github.com/sdfpzxc/c-plus-plus-training-materials/tree/main/homeworks/hw_03%2005.12.26) |
 | **Урок 04** | Повторение и изучение работы контейнеров | [lesson_04](https://github.com/sdfpzxc/c-plus-plus-training-materials/tree/main/homeworks/hw_04%2006.12.26) |
 | **Урок 05** | Изучение vector, map, итераторы и указателей | [lesson_05](https://github.com/sdfpzxc/c-plus-plus-training-materials/tree/main/homeworks/hw_05%2006.12.26) |
-| **Практика** | Практические задания с уроков | [practice]() |
-| **Экзамен и тесты** | Экзамен и тестовые задания | [tests]() |
-| **Теория** | Теоретические материалы | [theory]() |
+| **Практика** | Практические задания с уроков | [practice](https://github.com/sdfpzxc/c-plus-plus-training-materials/tree/main/practice) |
+| **Экзамен и тесты** | Экзамен и тестовые задания | [exams](https://github.com/sdfpzxc/c-plus-plus-training-materials/tree/main/exams) |
+| **Теория** | Теоретические материалы | [lectures](https://github.com/sdfpzxc/c-plus-plus-training-materials/tree/main/lectures) |
+| **Материалы** | Теоретические материалы | [materials](https://github.com/sdfpzxc/c-plus-plus-training-materials/tree/main/materials) |
