@@ -31,7 +31,11 @@
 
 | Урок | Тема | Ссылка |
 | :--- | :--- | :--- |
-| **Урок 01** | Введение в C++. Синтаксис, типы данных, ввод/вывод | [lesson_01]() |
+| **Урок 01** | Введение в C++. Синтаксис, типы данных, ввод/вывод | [lesson_01](https://github.com/sdfpzxc/c-plus-plus-training-materials/tree/main/homeworks/hw_01%2027.11.26) |
+| **Урок 02** | Повторение и практическое применение рефакторинга кода | [lesson_02](https://github.com/sdfpzxc/c-plus-plus-training-materials/tree/main/homeworks/hw_02%2005.12.26) |
+| **Урок 03** | Повторение и изучение работы памяти | [lesson_03](https://github.com/sdfpzxc/c-plus-plus-training-materials/tree/main/homeworks/hw_03%2005.12.26) |
+| **Урок 04** | Повторение и изучение работы контейнеров | [lesson_04](https://github.com/sdfpzxc/c-plus-plus-training-materials/tree/main/homeworks/hw_04%2006.12.26) |
+| **Урок 05** | Изучение vector, map, итераторы и указателей | [lesson_05](https://github.com/sdfpzxc/c-plus-plus-training-materials/tree/main/homeworks/hw_05%2006.12.26) |
 | **Практика** | Практические задания с уроков | [practice]() |
 | **Экзамен и тесты** | Экзамен и тестовые задания | [tests]() |
 | **Теория** | Теоретические материалы | [theory]() |
